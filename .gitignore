@@ -1,0 +1,9 @@
+# C编译文件
+*.exe
+*.o
+*.out
+# VSCode缓存
+.vscode/
+# 日志
+*.log
+data.txt
